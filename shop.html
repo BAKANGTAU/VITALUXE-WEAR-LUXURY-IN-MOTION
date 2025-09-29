@@ -1,0 +1,160 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - Vitaluxe Active Wear</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <div class="logo text-2xl font-bold">
+        <a href="index.html"><span class="text-orange-500">Vita</span><span>luxe</span></a>
+      </div>
+      <div class="nav-links hidden md:flex space-x-8">
+        <a href="index.html" class="nav-link">Home</a>
+       
+      </div>
+      <div class="nav-icons flex space-x-4">
+        <a href="#" class="nav-icon"><i class="fas fa-search"></i></a>
+        <a href="#" class="nav-icon"><i class="fas fa-user"></i></a>
+        <a href="#" class="nav-icon relative">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count absolute -top-2 -right-2 bg-orange-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+        </a>
+        <button class="md:hidden nav-icon" id="mobile-menu-button">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu hidden md:hidden bg-white py-4 px-6 shadow-lg" id="mobile-menu">
+      <a href="index.html" class="block py-2">Home</a>
+      <a href="shop.html" class="block py-2">Shop</a>
+      <a href="about.html" class="block py-2">About</a>
+      <a href="contact.html" class="block py-2">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Shop Header -->
+  <section class="shop-header bg-gray-100 py-12">
+    <div class="container mx-auto px-6 text-center">
+      <h1 class="text-4xl font-bold mb-4">Our Gym Collection</h1>
+      <p class="text-lg max-w-2xl mx-auto">Equip your workouts with premium apparel and accessories designed to fuel your active lifestyle.</p>
+    </div>
+  </section>
+
+  <!-- Shop Content (Products Only) -->
+  <section class="shop-content py-12">
+    <div class="container mx-auto px-6">
+      <div class="products-grid">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Product 1 -->
+          <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="images/crop top (2).jpg" alt="Black 2 piece gym set" class="w-full h-56 object-cover rounded mb-4">
+            <h3 class="text-lg font-bold mb-2">Black 2 Piece Gymset</h3>
+            <p class="text-gray-600 mb-2">Comfortable gymset at a cheaper price</p>
+            <span class="text-orange-500 font-bold text-xl">P200</span>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="images/T SHIRT (2).jpg" alt="Vitaluxe T-shirt" class="w-full h-56 object-cover rounded mb-4">
+            <h3 class="text-lg font-bold mb-2">Vitaluxe T-shirt</h3>
+            <p class="text-gray-600 mb-2">Unisex T-shirt</p>
+            <span class="text-orange-500 font-bold text-xl">P180</span>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="images/family 3.jpg" alt="Long Tights" class="w-full h-56 object-cover rounded mb-4">
+            <h3 class="text-lg font-bold mb-2">Long Tights</h3>
+            <p class="text-gray-600 mb-2">For women</p>
+            <span class="text-orange-500 font-bold text-xl">P210</span>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="images/banayana.jpg" alt="Short tights" class="w-full h-56 object-cover rounded mb-4">
+            <h3 class="text-lg font-bold mb-2">Short Tights</h3>
+            <p class="text-gray-600 mb-2">For women</p>
+            <span class="text-orange-500 font-bold text-xl">P160</span>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="images/nice thing.jpg" alt="Long tights and T-shirt" class="w-full h-56 object-cover rounded mb-4">
+            <h3 class="text-lg font-bold mb-2">Long Tights + T-shirt</h3>
+            <p class="text-gray-600 mb-2">Affordable gym wear</p>
+            <span class="text-orange-500 font-bold text-xl">P390</span>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="bg-white p-4 rounded-lg shadow-md">
+            <img src="images/WhatsApp Image 2025-09-17 at 09.42.40_7ae4a226.jpg" alt="Tights + Unisex T-shirt" class="w-full h-56 object-cover rounded mb-4">
+            <h3 class="text-lg font-bold mb-2">Tights + Vitaluxe T-Shirt</h3>
+            <p class="text-gray-600 mb-2">Comfortable T-shirt and tights</p>
+            <span class="text-orange-500 font-bold text-xl">P370</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter py-12 bg-orange-500 text-white">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-4">Stay Updated</h2>
+      <p class="mb-8 max-w-2xl mx-auto">Subscribe to our newsletter for exclusive offers, new arrivals, and workout tips.</p>
+      <form class="newsletter-form max-w-md mx-auto flex">
+        <input type="email" placeholder="Your email address" class="flex-grow px-4 py-2 rounded-l focus:outline-none text-gray-800">
+        <button type="submit" class="btn-newsletter">Subscribe</button>
+      </form>
+    </div>
+  </section>
+  
+
+  <!-- Footer -->
+  <footer class="footer bg-gray-900 text-white py-8">
+    <div class="container mx-auto px-6">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="footer-col">
+          <h3 class="text-xl font-bold mb-4">Vitaluxe Active Wear</h3>
+          <p>Your trusted destination for premium gym apparel and fitness gear.</p>
+        </div>
+        <div class="footer-col">
+          <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+          <ul>
+            <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
+            <li class="mb-2"><a href="shop.html" class="footer-link">Shop</a></li>
+            <li class="mb-2"><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+       
+        <div class="footer-col">
+          <h4 class="text-lg font-semibold mb-4">Connect With Us</h4>
+          <div class="social-icons flex space-x-4">
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="border-t border-gray-700 mt-8 pt-6 text-center">
+        <p>&copy; 2025 Vitaluxe Active Wear. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+```

@@ -1,0 +1,230 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitaluxe Active Wear - Premium Gym Equipment</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <div class="logo text-2xl font-bold">
+                <a href="index.html"><span class="text-orange-500">Vita</span><span>luxe</span></a>
+            </div>
+            <div class="nav-links hidden md:flex space-x-8">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="shop.html" class="nav-link">Shop</a>    
+            </div>
+            <div class="nav-icons flex space-x-4">
+                <a href="#" class="nav-icon"><i class="fas fa-search"></i></a>
+                <a href="#" class="nav-icon"><i class="fas fa-user"></i></a>
+                <a href="#" class="nav-icon relative">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count absolute -top-2 -right-2 bg-orange-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">0</span>
+                </a>
+                <button class="md:hidden nav-icon" id="mobile-menu-button">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu hidden md:hidden bg-white py-4 px-6 shadow-lg" id="mobile-menu">
+            <a href="index.html" class="block py-2">Home</a>
+            <a href="shop.html" class="block py-2">Shop</a>
+            <a href="about.html" class="block py-2">About</a>
+            <a href="contact.html" class="block py-2">Contact</a>
+            <a href="faq.html" class="block py-2">FAQ</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero bg-gray-100 py-16">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="hero-text md:w-1/2 mb-8 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Luxury in <span class="text-orange-500">Motion</span></h1>
+                <p class="text-lg mb-6">Explore premium gym equipment and active wear designed to power your training and lifestyle.</p>
+                
+                <a href="shop.html" class="inline-block font-bold bg-orange-500 text-white px-6 py-3 rounded-lg shadow-lg hover:bg-orange-600 transition">
+    Shop Now
+</a>
+
+            </div>
+            <div class="hero-image md:w-1/2 flex justify-center">
+                <img src="images/WhatsApp Image 2025-09-23 at 15.49.25_15d82032.jpg" class="rounded-lg shadow-xl max-w-full h-auto" alt="Vitaluxe Gym Gear">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products py-12 bg-gray-100" id="products">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Featured Products</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8" id="products-container">
+                <!-- Product cards inserted by JS -->
+            </div>
+            <div class="text-center mt-12">
+                <a href="shop.html" class="btn-secondary inline-block">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about py-12 bg-white" id="about">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+            
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-3xl font-bold mb-6">Our Description</h2>
+                    <p class="mb-4">Vitaluxe is a partnership-owned activewear brand dedicated to blending comfort, luxury, and style in gym wear. Our mission is to inspire confidence and elevate everyday movement through high-quality apparel tailored for both men and women. We offer a wide range of products including men’s gym shorts, caps, and t-shirts, as well as women’s branded tights, crop tops, gym shorts, and hoodies.
+
+With a vision to become a leading global brand in activewear, Vitaluxe is redefining how luxury and performance merge in fitness fashion. Our target market includes young adults, professionals, and  for an active lifestyle, whether in the gym, outdoors, or everyday life.</p>
+                    <p class="mb-6"></p>
+                    <a href="about.html" class="btn-secondary inline-block">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    
+    <!-- Contact Section -->
+    <section class="contact py-12 bg-white" id="contact">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12">Contact Us</h2>
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <form class="contact-form">
+                        <div class="mb-4">
+                            <label for="name" class="block mb-2">Name</label>
+                            <input type="text" id="name" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-500">
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block mb-2">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-500">
+                        </div>
+                        <div class="mb-4">
+                            <label for="message" class="block mb-2">Message</label>
+                            <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded focus:outline-none focus:ring-2 focus:ring-orange-500"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h3 class="text-xl font-bold mb-4">Our Info</h3>
+                    <div class="contact-info mb-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-map-marker-alt mr-3 text-orange-500"></i>
+                            <span>Gaborone</span>
+                        </div>
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-phone mr-3 text-orange-500"></i>
+                            <span>267 71604386</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope mr-3 text-orange-500"></i>
+                            <span>support@vitaluxe.com</span>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4">Store Hours</h3>
+                    <div class="store-hours">
+                        <div class="flex justify-between mb-2">
+                            <span>Monday - Friday</span>
+                            <span>9:00 AM - 7:00 PM</span>
+                        </div>
+                        <div class="flex justify-between mb-2">
+                            <span>Saturday</span>
+                            <span>10:00 AM - 6:00 PM</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Sunday</span>
+                            <span>Closed</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-gray-900 text-white py-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="footer-col">
+                    <h3 class="text-xl font-bold mb-4">Vitaluxe Active Wear</h3>
+                    <p>Your trusted source for gym clothing and performance wear .</p>
+                </div>
+                <div class="footer-col">
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul>
+                        <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
+                        <li class="mb-2"><a href="shop.html" class="footer-link">Shop</a></li>
+                        <li class="mb-2"><a href="about.html" class="footer-link">About</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="text-lg font-semibold mb-4">Customer Service</h4>
+                    <ul>
+                        <li class="mb-2"><a href="faq.html" class="footer-link">FAQs</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Shipping Policy</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Returns & Exchanges</a></li>
+                        <li><a href="#" class="footer-link">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="text-lg font-semibold mb-4">Connect With Us</h4>
+                    <div class="social-icons flex space-x-4">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-6 text-center">
+                <p>&copy; 2025 Vitaluxe Active Wear. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Products -->
+    <script>
+        const products = [
+            {
+                id: 1,
+                name: "Adjustable Dumbbell Set",
+                price: 199.99,
+                description: "Compact, space-saving dumbbells adjustable up to 50lbs.",
+                image: "https://images.unsplash.com/photo-1598970434795-0c54fe7c0641?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 2,
+                name: "Treadmill Pro 3000",
+                price: 899.99,
+                description: "High-performance treadmill with incline and heart-rate monitor.",
+                image: "https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 3,
+                name: "Yoga Mat Deluxe",
+                price: 39.99,
+                description: "Non-slip, eco-friendly yoga mat for ultimate comfort and support.",
+                image: "https://images.unsplash.com/photo-1549576490-b0b4831ef60a?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 4,
+                name: "Vitaluxe Gym Shorts",
